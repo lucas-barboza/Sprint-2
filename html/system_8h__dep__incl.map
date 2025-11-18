@@ -1,0 +1,34 @@
+<map id="src/system.h" name="src/system.h">
+<area shape="rect" id="Node000001" title="Cabeçalho da classe System, a unidade fundamental do modelo." alt="" coords="387,5,492,31"/>
+<area shape="rect" id="Node000002" href="$flow_8h.html" title="Cabeçalho da classe abstrata Flow, que define o fluxo entre sistemas." alt="" coords="286,79,369,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="411,40,347,81,344,76,408,36"/>
+<area shape="rect" id="Node000004" href="$model_8h.html" title="Cabeçalho da classe Model, o contêiner principal da simulação." alt="" coords="149,152,247,177"/>
+<area shape="poly" id="edge15_Node000001_Node000004" title=" " alt="" coords="376,37,325,55,275,81,254,98,235,118,208,153,203,150,231,114,250,94,273,76,323,50,374,32"/>
+<area shape="rect" id="Node000006" href="$mySim_8h.html" title="Arquivo de cabeçalho agregador para o núcleo do simulador." alt="" coords="11,233,113,258"/>
+<area shape="poly" id="edge16_Node000001_Node000006" title=" " alt="" coords="373,31,310,46,238,69,168,105,135,127,107,154,92,173,81,195,67,233,62,232,76,193,87,171,103,150,132,123,165,100,236,64,309,40,372,26"/>
+<area shape="rect" id="Node000009" href="$funcional__tests_8h.html" title="Cabeçalho para os testes funcionais e definição das classes de fluxo concretas." alt="" coords="471,225,645,265"/>
+<area shape="poly" id="edge18_Node000001_Node000009" title=" " alt="" coords="454,42,550,224,546,226,449,44"/>
+<area shape="rect" id="Node000012" href="$unit__tests_8cpp.html" title="Implementação dos testes unitários para as classes do simulador." alt="" coords="275,233,446,258"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="447,44,450,107,446,143,435,178,424,196,410,212,382,235,378,230,407,208,420,193,430,176,441,142,445,106,441,44"/>
+<area shape="rect" id="Node000013" href="$system_8cpp.html" title="Implementação dos métodos da classe System." alt="" coords="597,79,717,104"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="488,32,622,76,621,81,486,37"/>
+<area shape="rect" id="Node000003" href="$flow_8cpp.html" title="Implementação dos métodos da classe Flow." alt="" coords="322,152,421,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,114,366,150,362,153,340,117"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="296,113,220,154,218,149,293,108"/>
+<area shape="poly" id="edge12_Node000002_Node000006" title=" " alt="" coords="273,104,206,122,171,136,138,154,116,173,97,195,70,234,66,231,93,192,112,169,135,150,168,131,204,117,272,98"/>
+<area shape="poly" id="edge13_Node000002_Node000009" title=" " alt="" coords="363,108,434,150,536,223,533,227,431,154,360,113"/>
+<area shape="poly" id="edge14_Node000002_Node000012" title=" " alt="" coords="318,118,310,147,313,177,329,207,350,231,346,234,325,210,307,178,305,146,313,116"/>
+<area shape="rect" id="Node000005" href="$model_8cpp.html" title="Implementação dos métodos da classe Model." alt="" coords="137,233,251,258"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="199,191,197,233,192,232,194,191"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="167,187,83,235,81,230,165,182"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="261,177,472,223,471,228,260,182"/>
+<area shape="poly" id="edge11_Node000004_Node000012" title=" " alt="" coords="235,181,338,230,336,235,233,186"/>
+<area shape="rect" id="Node000007" href="$src_2main_8cpp.html" title="Ponto de entrada principal do simulador MyVensim." alt="" coords="5,321,111,346"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="63,272,61,320,56,320,58,272"/>
+<area shape="rect" id="Node000008" href="$mySim_8cpp.html" title="Arquivo de implementação para mySim.h." alt="" coords="135,321,253,346"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="93,263,178,318,175,323,90,268"/>
+<area shape="rect" id="Node000010" href="$funcional__tests_8cpp.html" title="Implementação dos testes funcionais e das classes de fluxo concretas." alt="" coords="373,313,548,353"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="528,276,484,315,480,311,525,272"/>
+<area shape="rect" id="Node000011" href="$test_2funcional_2main_8cpp.html" title="Ponto de entrada para a execução dos testes funcionais." alt="" coords="572,321,747,346"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="593,272,647,318,644,322,589,276"/>
+</map>

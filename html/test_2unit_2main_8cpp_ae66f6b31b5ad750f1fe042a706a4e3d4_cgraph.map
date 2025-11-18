@@ -1,0 +1,25 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title="Função principal que executa todos os testes unitários em sequência." alt="" coords="5,103,60,128"/>
+<area shape="rect" id="Node000002" href="$unit__tests_8h.html#a5522781996956d761bf779636ea198d1" title="Testa a criação e os atributos da classe abstrata Flow." alt="" coords="112,53,191,79"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,102,106,82,108,87,61,107"/>
+<area shape="rect" id="Node000003" href="$unit__tests_8cpp.html#a2362cf9aabf835b2e61f2a92703661c7" title=" " alt="" coords="108,103,195,128"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="60,113,94,113,94,118,60,118"/>
+<area shape="rect" id="Node000010" href="$unit__tests_8cpp.html#a8770d8c972137bc8963fe1ec4ff07067" title=" " alt="" coords="266,153,362,179"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="61,123,109,138,183,151,253,159,252,164,182,157,107,143,60,128"/>
+<area shape="rect" id="Node000004" href="$classModel.html#a6c36d55e961bf789cda25772e4246c45" title="Adiciona um sistema ao modelo." alt="" coords="243,104,385,129"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="195,113,229,113,229,119,195,118"/>
+<area shape="rect" id="Node000005" href="$classModel.html#add1d986de06782723836ea6e07b9e6b6" title="Executa a simulação." alt="" coords="269,55,359,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="194,100,257,81,258,87,195,105"/>
+<area shape="rect" id="Node000006" href="$classFlow.html#a1f3858f90d141807377c2640fb5dd0fc" title="Obtém o sistema de origem." alt="" coords="440,55,565,80"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="359,65,426,65,426,70,359,70"/>
+<area shape="rect" id="Node000007" href="$classFlow.html#aff8a0f8ca8dc50d37c92ab7556e172b5" title="Obtém o sistema de destino." alt="" coords="442,5,563,31"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="359,53,439,32,441,37,360,58"/>
+<area shape="rect" id="Node000008" href="$classSystem.html#aa7d17369d1034e7d8643a63f69d1901d" title="Obtém o valor atual do sistema." alt="" coords="435,153,571,179"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="361,77,387,90,402,103,411,116,421,128,435,140,445,145,442,150,432,144,417,132,407,119,398,107,384,95,358,82"/>
+<area shape="rect" id="Node000009" href="$classSystem.html#a5343de0a45485edd88bc87f338fe9a19" title="Define um novo valor para o sistema." alt="" coords="435,104,570,129"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="360,76,441,98,439,103,359,82"/>
+<area shape="poly" id="edge11_Node000010_Node000008" title=" " alt="" coords="362,163,421,163,421,169,362,169"/>
+<area shape="poly" id="edge12_Node000010_Node000009" title=" " alt="" coords="362,151,439,130,441,136,363,156"/>
+<area shape="rect" id="Node000011" href="$classSystem.html#a30116b105d876ff2b445c0c7d99816bb" title="Obtém o nome do sistema." alt="" coords="433,203,572,228"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="363,176,441,196,439,202,362,181"/>
+</map>

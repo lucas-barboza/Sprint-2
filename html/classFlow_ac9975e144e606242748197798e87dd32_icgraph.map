@@ -1,0 +1,7 @@
+<map id="Flow::Flow" name="Flow::Flow">
+<area shape="rect" id="Node000001" title="Construtor padrão." alt="" coords="180,31,271,56"/>
+<area shape="rect" id="Node000002" href="$classFlow.html#a5a65e36c874c5cd5283ac32a33eb0a8b" title="Construtor de cópia." alt="" coords="23,5,114,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,36,114,28,115,23,167,31"/>
+<area shape="rect" id="Node000003" href="$classFlow.html#a5f7550e37445bb6ae955beffd1fa857a" title="Operador de atribuição." alt="" coords="5,55,132,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,55,133,60,132,55,166,50"/>
+</map>

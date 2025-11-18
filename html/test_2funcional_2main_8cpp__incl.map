@@ -1,0 +1,22 @@
+<map id="test/funcional/main.cpp" name="test/funcional/main.cpp">
+<area shape="rect" id="Node000001" title="Ponto de entrada para a execução dos testes funcionais." alt="" coords="72,5,247,31"/>
+<area shape="rect" id="Node000002" href="$funcional__tests_8h.html" title="Cabeçalho para os testes funcionais e definição das classes de fluxo concretas." alt="" coords="27,79,161,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,33,116,70,112,67,146,29"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="185,79,265,104"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="172,29,207,67,203,70,168,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="22,372,81,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="85,106,47,156,27,190,12,226,9,262,15,298,26,331,39,359,35,361,21,333,9,299,3,262,7,225,22,187,43,153,81,103"/>
+<area shape="rect" id="Node000004" href="$model_8h.html" title="Cabeçalho da classe Model, o contêiner principal da simulação." alt="" coords="82,152,205,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="104,103,130,139,125,142,100,106"/>
+<area shape="rect" id="Node000005" href="$system_8h.html" title="Cabeçalho da classe System, a unidade fundamental do modelo." alt="" coords="126,299,209,324"/>
+<area shape="poly" id="edge10_Node000002_Node000005" title=" " alt="" coords="147,102,187,120,204,133,219,151,227,168,229,187,223,225,206,260,187,289,183,286,202,258,217,223,224,187,221,170,214,153,201,137,184,124,145,107"/>
+<area shape="rect" id="Node000006" href="$flow_8h.html" title="Cabeçalho da classe abstrata Flow, que define o fluxo entre sistemas." alt="" coords="21,225,81,251"/>
+<area shape="poly" id="edge11_Node000002_Node000006" title=" " alt="" coords="91,105,72,153,58,212,53,211,67,151,86,103"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="156,176,171,198,183,225,185,257,179,286,174,285,180,256,178,226,166,200,151,179"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="130,179,79,219,75,215,127,175"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="105,225,168,251"/>
+<area shape="poly" id="edge9_Node000004_Node000007" title=" " alt="" coords="145,178,142,212,136,212,139,177"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="150,326,83,367,80,362,147,322"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="54,251,54,358,49,358,49,251"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="71,248,138,289,135,294,68,253"/>
+</map>

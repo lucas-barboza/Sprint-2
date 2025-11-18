@@ -1,0 +1,10 @@
+Ter um add que adiciona para todos. Polimofismo
+
+Não pode deletar model e tambem deletar system e flux.
+Ele não quer que mudanças em evalanche.
+Não quer arquitetura em monolito.
+sprint 4:
+bilioteca myvensim
+
+ARRUMAR O RETORNO DA FUNÇÃO TAMBEM
+

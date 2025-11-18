@@ -1,0 +1,32 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title="Função principal que executa todos os testes funcionais em sequência." alt="" coords="5,156,60,181"/>
+<area shape="rect" id="Node000002" href="$funcional__tests_8cpp.html#ab5b2fd66ce3b2f1996afb4d0368962c3" title=" " alt="" coords="119,107,289,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,157,107,141,136,133,137,138,109,146,61,162"/>
+<area shape="rect" id="Node000010" href="$funcional__tests_8cpp.html#ab8a16a2ec03d4962454728491b968d6b" title=" " alt="" coords="108,205,300,231"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="61,175,109,190,140,199,139,204,107,195,59,180"/>
+<area shape="rect" id="Node000011" href="$funcional__tests_8cpp.html#a873703af6cfeefd5cfd67aef5493ea68" title=" " alt="" coords="117,156,291,181"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="60,166,103,166,103,171,60,171"/>
+<area shape="rect" id="Node000003" href="$classModel.html#a6668dfab0cefe8a4c62d6be360f6196b" title="Adiciona um fluxo ao modelo." alt="" coords="357,156,482,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="261,129,351,150,349,156,259,135"/>
+<area shape="rect" id="Node000004" href="$classModel.html#a6c36d55e961bf789cda25772e4246c45" title="Adiciona um sistema ao modelo." alt="" coords="348,205,491,231"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="275,130,301,141,317,153,326,166,335,178,350,190,362,197,359,202,346,195,331,182,322,169,313,157,299,146,273,134"/>
+<area shape="rect" id="Node000005" href="$classSystem.html#aa7d17369d1034e7d8643a63f69d1901d" title="Obtém o valor atual do sistema." alt="" coords="539,204,675,229"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="290,113,388,119,441,127,492,141,541,165,582,193,579,198,538,169,490,146,439,132,387,124,290,119"/>
+<area shape="rect" id="Node000006" href="$classModel.html#add1d986de06782723836ea6e07b9e6b6" title="Executa a simulação." alt="" coords="374,55,465,80"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="257,104,360,79,361,84,258,109"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="456,78,492,97,537,139,587,192,583,196,533,143,489,102,454,82"/>
+<area shape="rect" id="Node000007" href="$classFlow.html#a1f3858f90d141807377c2640fb5dd0fc" title="Obtém o sistema de origem." alt="" coords="544,5,669,31"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="464,53,544,32,545,37,466,58"/>
+<area shape="rect" id="Node000008" href="$classFlow.html#aff8a0f8ca8dc50d37c92ab7556e172b5" title="Obtém o sistema de destino." alt="" coords="546,55,667,80"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="465,65,532,65,532,70,465,70"/>
+<area shape="rect" id="Node000009" href="$classSystem.html#a5343de0a45485edd88bc87f338fe9a19" title="Define um novo valor para o sistema." alt="" coords="539,104,674,129"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="466,77,545,98,544,103,464,82"/>
+<area shape="poly" id="edge11_Node000010_Node000003" title=" " alt="" coords="259,203,349,182,351,187,261,208"/>
+<area shape="poly" id="edge12_Node000010_Node000004" title=" " alt="" coords="300,215,334,215,334,221,300,221"/>
+<area shape="poly" id="edge13_Node000010_Node000005" title=" " alt="" coords="226,229,280,259,313,274,349,285,388,293,420,296,451,294,490,285,538,263,578,236,581,240,541,268,492,290,452,299,420,302,387,298,347,290,312,279,277,264,223,233"/>
+<area shape="poly" id="edge14_Node000010_Node000006" title=" " alt="" coords="271,203,298,190,395,88,399,92,302,195,273,208"/>
+<area shape="poly" id="edge16_Node000011_Node000003" title=" " alt="" coords="292,166,343,166,343,171,292,171"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="261,179,351,200,349,205,259,184"/>
+<area shape="poly" id="edge18_Node000011_Node000005" title=" " alt="" coords="275,179,301,190,317,203,326,217,334,230,349,240,376,248,403,253,460,253,514,244,560,231,561,236,515,249,461,258,403,258,374,253,347,244,330,233,321,220,313,207,299,195,273,184"/>
+<area shape="poly" id="edge19_Node000011_Node000006" title=" " alt="" coords="264,153,299,141,348,114,389,86,392,91,351,119,301,146,265,158"/>
+</map>

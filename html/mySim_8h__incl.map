@@ -1,0 +1,17 @@
+<map id="src/mySim.h" name="src/mySim.h">
+<area shape="rect" id="Node000001" title="Arquivo de cabeçalho agregador para o núcleo do simulador." alt="" coords="27,5,130,31"/>
+<area shape="rect" id="Node000002" href="$system_8h.html" title="Cabeçalho da classe System, a unidade fundamental do modelo." alt="" coords="5,225,88,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,33,48,53,32,80,24,106,22,127,29,177,39,212,34,213,24,178,17,127,19,105,27,78,43,50,63,29"/>
+<area shape="rect" id="Node000004" href="$flow_8h.html" title="Cabeçalho da classe abstrata Flow, que define o fluxo entre sistemas." alt="" coords="134,152,194,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="92,29,130,77,158,138,153,140,126,80,88,32"/>
+<area shape="rect" id="Node000005" href="$model_8h.html" title="Cabeçalho da classe Model, o contêiner principal da simulação." alt="" coords="41,79,116,104"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="81,31,81,65,76,65,76,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="56,299,115,324"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="55,250,75,285,70,288,51,252"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="147,180,79,220,76,216,144,175"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="160,179,100,288,96,285,155,177"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="69,106,51,127,37,153,34,183,40,212,35,213,29,183,32,151,47,124,65,102"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="94,102,141,141,138,145,91,106"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="47,152,110,177"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="81,104,81,138,76,138,76,104"/>
+</map>

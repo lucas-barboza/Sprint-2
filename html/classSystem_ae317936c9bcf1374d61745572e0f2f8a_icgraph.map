@@ -1,0 +1,7 @@
+<map id="System::System" name="System::System">
+<area shape="rect" id="Node000001" title="Construtor padrão." alt="" coords="199,31,327,56"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#ac6422081d08c3ac145a6d7c6d9f5bae7" title="Operador de atribuição." alt="" coords="5,5,151,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,35,151,31,151,25,185,30"/>
+<area shape="rect" id="Node000003" href="$classSystem.html#ae95d7374f80fdfaee096e95c1abc438c" title="Construtor de cópia." alt="" coords="14,55,142,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,56,143,62,142,56,184,51"/>
+</map>

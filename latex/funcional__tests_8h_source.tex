@@ -1,0 +1,43 @@
+\doxysection{funcional\+\_\+tests.\+h}
+\hypertarget{funcional__tests_8h_source}{}\label{funcional__tests_8h_source}\index{test/funcional/funcional\_tests.h@{test/funcional/funcional\_tests.h}}
+\mbox{\hyperlink{funcional__tests_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ FUNCTIONAL\_TESTS\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ FUNCTIONAL\_TESTS\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{model_8h}{../../src/model.h}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{system_8h}{../../src/system.h}}"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{flow_8h}{../../src/flow.h}}"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00017\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{funcional__tests_8h_ab8a16a2ec03d4962454728491b968d6b}{exponentialFunctionalTest}}();}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00022\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{funcional__tests_8h_a873703af6cfeefd5cfd67aef5493ea68}{logisticalFunctionalTest}}();}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00027\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{funcional__tests_8h_ab5b2fd66ce3b2f1996afb4d0368962c3}{complexFunctionalTest}}();}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00036\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classExponential_a498f2883ade8fa4a9e4507858ebe31b7}{Exponential}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classFlow_ac9975e144e606242748197798e87dd32}{Flow}}\ \{}
+\DoxyCodeLine{00037\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{classExponential_a498f2883ade8fa4a9e4507858ebe31b7}{Exponential}}(std::string\ name,\ \mbox{\hyperlink{classSystem}{System}}*\ source,\ \mbox{\hyperlink{classSystem}{System}}*\ target);}
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{classExponential_a498f2883ade8fa4a9e4507858ebe31b7}{\string~Exponential}}()\ \{\}}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classExponential_a7fe316e246a440fd38c5d06ff4046d11}{execute}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00041\ \};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00051\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808}{Logistical}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classFlow_ac9975e144e606242748197798e87dd32}{Flow}}\ \{}
+\DoxyCodeLine{00052\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00053\ \ \ \ \ \mbox{\hyperlink{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808}{Logistical}}(std::string\ name,\ \mbox{\hyperlink{classSystem}{System}}*\ source,\ \mbox{\hyperlink{classSystem}{System}}*\ target);}
+\DoxyCodeLine{00054\ \ \ \ \ \mbox{\hyperlink{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808}{\string~Logistical}}()\ \{\}}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classLogistical_af7262017be238ab749989cd5728aaaa7}{execute}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00056\ \};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00066\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classComplex_af828e2221457518b5ac9fd2e99e426c4}{Complex}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classFlow_ac9975e144e606242748197798e87dd32}{Flow}}\ \{}
+\DoxyCodeLine{00067\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00068\ \ \ \ \ \mbox{\hyperlink{classComplex_af828e2221457518b5ac9fd2e99e426c4}{Complex}}(std::string\ name,\ \mbox{\hyperlink{classSystem}{System}}*\ source,\ \mbox{\hyperlink{classSystem}{System}}*\ target);}
+\DoxyCodeLine{00069\ \ \ \ \ \mbox{\hyperlink{classComplex_af828e2221457518b5ac9fd2e99e426c4}{\string~Complex}}()\ \{\}}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classComplex_a4816322e89af39f11acc39289772006b}{execute}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00071\ \};}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

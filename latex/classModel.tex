@@ -1,0 +1,183 @@
+\doxysection{Model Class Reference}
+\hypertarget{classModel}{}\label{classModel}\index{Model@{Model}}
+
+
+Gerencia e executa a simulação contendo todos os sistemas e fluxos.  
+
+
+
+
+{\ttfamily \#include $<$model.\+h$>$}
+
+
+
+Collaboration diagram for Model\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=164pt]{classModel__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classModel_ae3b375de5f6df4faf74a95d64748e048}\label{classModel_ae3b375de5f6df4faf74a95d64748e048} 
+{\bfseries Model} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{classModel}{Model}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classModel_a48858e5f328ba822b430d86a76a6ceeb}{Model}} (const \mbox{\hyperlink{classModel}{Model}} \&other)
+\begin{DoxyCompactList}\small\item\em Construtor de cópia. \end{DoxyCompactList}\item 
+\Hypertarget{classModel_ad6ebd2062a0b823db841a0b88baac4c0}\label{classModel_ad6ebd2062a0b823db841a0b88baac4c0} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Model} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classModel}{Model}} \& \mbox{\hyperlink{classModel_aaa76b9c72b66fa245f6b7b92d1ecc032}{operator=}} (const \mbox{\hyperlink{classModel}{Model}} \&other)
+\begin{DoxyCompactList}\small\item\em Operador de atribuição. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classModel_a6c36d55e961bf789cda25772e4246c45}{add\+System}} (\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}system)
+\begin{DoxyCompactList}\small\item\em Adiciona um sistema ao modelo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classModel_a6668dfab0cefe8a4c62d6be360f6196b}{add\+Flow}} (\mbox{\hyperlink{classFlow}{Flow}} \texorpdfstring{$\ast$}{*}flow)
+\begin{DoxyCompactList}\small\item\em Adiciona um fluxo ao modelo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classModel_add1d986de06782723836ea6e07b9e6b6}{run}} (int start, int end, int step)
+\begin{DoxyCompactList}\small\item\em Executa a simulação. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Gerencia e executa a simulação contendo todos os sistemas e fluxos. 
+
+\label{doc-constructors}
+\Hypertarget{classModel_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classModel_a48858e5f328ba822b430d86a76a6ceeb}\index{Model@{Model}!Model@{Model}}
+\index{Model@{Model}!Model@{Model}}
+\doxysubsubsection{\texorpdfstring{Model()}{Model()}}
+{\footnotesize\ttfamily \label{classModel_a48858e5f328ba822b430d86a76a6ceeb} 
+Model\+::\+Model (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classModel}{Model}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Construtor de cópia. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & O outro objeto \doxylink{classModel}{Model} a ser copiado. \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=282pt]{classModel_a48858e5f328ba822b430d86a76a6ceeb_cgraph}
+\end{center}
+\end{figure}
+
+
+\label{doc-func-members}
+\Hypertarget{classModel_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classModel_a6668dfab0cefe8a4c62d6be360f6196b}\index{Model@{Model}!addFlow@{addFlow}}
+\index{addFlow@{addFlow}!Model@{Model}}
+\doxysubsubsection{\texorpdfstring{addFlow()}{addFlow()}}
+{\footnotesize\ttfamily \label{classModel_a6668dfab0cefe8a4c62d6be360f6196b} 
+void Model\+::add\+Flow (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFlow}{Flow}} \texorpdfstring{$\ast$}{*}}]{flow}{}\end{DoxyParamCaption})}
+
+
+
+Adiciona um fluxo ao modelo. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em flow} & Um ponteiro para o \doxylink{classFlow}{Flow} a ser adicionado. \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classModel_a6668dfab0cefe8a4c62d6be360f6196b_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classModel_a6c36d55e961bf789cda25772e4246c45}\index{Model@{Model}!addSystem@{addSystem}}
+\index{addSystem@{addSystem}!Model@{Model}}
+\doxysubsubsection{\texorpdfstring{addSystem()}{addSystem()}}
+{\footnotesize\ttfamily \label{classModel_a6c36d55e961bf789cda25772e4246c45} 
+void Model\+::add\+System (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}}]{system}{}\end{DoxyParamCaption})}
+
+
+
+Adiciona um sistema ao modelo. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em system} & Um ponteiro para o \doxylink{classSystem}{System} a ser adicionado. \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classModel_a6c36d55e961bf789cda25772e4246c45_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classModel_aaa76b9c72b66fa245f6b7b92d1ecc032}\index{Model@{Model}!operator=@{operator=}}
+\index{operator=@{operator=}!Model@{Model}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \label{classModel_aaa76b9c72b66fa245f6b7b92d1ecc032} 
+\mbox{\hyperlink{classModel}{Model}} \& Model\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classModel}{Model}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Operador de atribuição. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & O outro objeto \doxylink{classModel}{Model} a ser atribuído. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Uma referência para este objeto ({\ttfamily \texorpdfstring{$\ast$}{*}this}). 
+\end{DoxyReturn}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=301pt]{classModel_aaa76b9c72b66fa245f6b7b92d1ecc032_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classModel_add1d986de06782723836ea6e07b9e6b6}\index{Model@{Model}!run@{run}}
+\index{run@{run}!Model@{Model}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily \label{classModel_add1d986de06782723836ea6e07b9e6b6} 
+void Model\+::run (\begin{DoxyParamCaption}\item[{int}]{start}{, }\item[{int}]{end}{, }\item[{int}]{step}{}\end{DoxyParamCaption})}
+
+
+
+Executa a simulação. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start} & Tempo inicial da simulação. \\
+\hline
+{\em end} & Tempo final da simulação. \\
+\hline
+{\em step} & O incremento de tempo a cada passo. \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=286pt]{classModel_add1d986de06782723836ea6e07b9e6b6_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classModel_add1d986de06782723836ea6e07b9e6b6_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\mbox{\hyperlink{model_8h}{model.\+h}}\item 
+src/\mbox{\hyperlink{model_8cpp}{model.\+cpp}}\end{DoxyCompactItemize}

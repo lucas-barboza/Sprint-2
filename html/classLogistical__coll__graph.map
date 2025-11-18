@@ -1,0 +1,5 @@
+<map id="Logistical" name="Logistical">
+<area shape="rect" id="Node000001" title="Implementação de um fluxo com crescimento logístico." alt="" coords="5,319,117,424"/>
+<area shape="rect" id="Node000002" href="$classFlow.html" title="Classe base abstrata para todos os fluxos do modelo." alt="" coords="9,5,114,271"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,284,64,318,59,318,59,284"/>
+</map>

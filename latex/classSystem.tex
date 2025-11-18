@@ -1,0 +1,189 @@
+\doxysection{System Class Reference}
+\hypertarget{classSystem}{}\label{classSystem}\index{System@{System}}
+
+
+Representa um estoque ou variável no modelo de simulação.  
+
+
+
+
+{\ttfamily \#include $<$system.\+h$>$}
+
+
+
+Collaboration diagram for System\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=159pt]{classSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classSystem_ae317936c9bcf1374d61745572e0f2f8a}\label{classSystem_ae317936c9bcf1374d61745572e0f2f8a} 
+{\bfseries System} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classSystem_a486235d75def65873cf39dd869ff03d1}{System}} (const std\+::string \&name, double value=0.\+0)
+\begin{DoxyCompactList}\small\item\em Construtor com parâmetros. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classSystem_ae95d7374f80fdfaee096e95c1abc438c}{System}} (const \mbox{\hyperlink{classSystem}{System}} \&other)
+\begin{DoxyCompactList}\small\item\em Construtor de cópia. \end{DoxyCompactList}\item 
+\Hypertarget{classSystem_a3be70bb338e3f062f821173fd15680d0}\label{classSystem_a3be70bb338e3f062f821173fd15680d0} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+System} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classSystem}{System}} \& \mbox{\hyperlink{classSystem_ac6422081d08c3ac145a6d7c6d9f5bae7}{operator=}} (const \mbox{\hyperlink{classSystem}{System}} \&other)
+\begin{DoxyCompactList}\small\item\em Operador de atribuição. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classSystem_a30116b105d876ff2b445c0c7d99816bb}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Obtém o nome do sistema. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classSystem_aa7d17369d1034e7d8643a63f69d1901d}{get\+Value}} () const
+\begin{DoxyCompactList}\small\item\em Obtém o valor atual do sistema. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_a5343de0a45485edd88bc87f338fe9a19}{set\+Value}} (double value)
+\begin{DoxyCompactList}\small\item\em Define um novo valor para o sistema. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Representa um estoque ou variável no modelo de simulação. 
+
+\label{doc-constructors}
+\Hypertarget{classSystem_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classSystem_a486235d75def65873cf39dd869ff03d1}\index{System@{System}!System@{System}}
+\index{System@{System}!System@{System}}
+\doxysubsubsection{\texorpdfstring{System()}{System()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classSystem_a486235d75def65873cf39dd869ff03d1} 
+System\+::\+System (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{double}]{value}{ = {\ttfamily 0.0}}\end{DoxyParamCaption})}
+
+
+
+Construtor com parâmetros. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & O nome do sistema. \\
+\hline
+{\em value} & O valor inicial do sistema. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSystem_ae95d7374f80fdfaee096e95c1abc438c}\index{System@{System}!System@{System}}
+\index{System@{System}!System@{System}}
+\doxysubsubsection{\texorpdfstring{System()}{System()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classSystem_ae95d7374f80fdfaee096e95c1abc438c} 
+System\+::\+System (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classSystem}{System}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Construtor de cópia. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & O outro objeto \doxylink{classSystem}{System} a ser copiado. \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=308pt]{classSystem_ae95d7374f80fdfaee096e95c1abc438c_cgraph}
+\end{center}
+\end{figure}
+
+
+\label{doc-func-members}
+\Hypertarget{classSystem_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSystem_a30116b105d876ff2b445c0c7d99816bb}\index{System@{System}!getName@{getName}}
+\index{getName@{getName}!System@{System}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily \label{classSystem_a30116b105d876ff2b445c0c7d99816bb} 
+std\+::string System\+::get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Obtém o nome do sistema. 
+
+\begin{DoxyReturn}{Returns}
+O nome como uma {\ttfamily std\+::string}. 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSystem_a30116b105d876ff2b445c0c7d99816bb_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classSystem_aa7d17369d1034e7d8643a63f69d1901d}\index{System@{System}!getValue@{getValue}}
+\index{getValue@{getValue}!System@{System}}
+\doxysubsubsection{\texorpdfstring{getValue()}{getValue()}}
+{\footnotesize\ttfamily \label{classSystem_aa7d17369d1034e7d8643a63f69d1901d} 
+double System\+::get\+Value (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Obtém o valor atual do sistema. 
+
+\begin{DoxyReturn}{Returns}
+O valor como um {\ttfamily double}. 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSystem_aa7d17369d1034e7d8643a63f69d1901d_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classSystem_ac6422081d08c3ac145a6d7c6d9f5bae7}\index{System@{System}!operator=@{operator=}}
+\index{operator=@{operator=}!System@{System}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \label{classSystem_ac6422081d08c3ac145a6d7c6d9f5bae7} 
+\mbox{\hyperlink{classSystem}{System}} \& System\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classSystem}{System}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Operador de atribuição. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & O outro objeto \doxylink{classSystem}{System} a ser atribuído. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Uma referência para este objeto ({\ttfamily \texorpdfstring{$\ast$}{*}this}). 
+\end{DoxyReturn}
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=321pt]{classSystem_ac6422081d08c3ac145a6d7c6d9f5bae7_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classSystem_a5343de0a45485edd88bc87f338fe9a19}\index{System@{System}!setValue@{setValue}}
+\index{setValue@{setValue}!System@{System}}
+\doxysubsubsection{\texorpdfstring{setValue()}{setValue()}}
+{\footnotesize\ttfamily \label{classSystem_a5343de0a45485edd88bc87f338fe9a19} 
+void System\+::set\+Value (\begin{DoxyParamCaption}\item[{double}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Define um novo valor para o sistema. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & O novo valor a ser definido. \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSystem_a5343de0a45485edd88bc87f338fe9a19_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\mbox{\hyperlink{system_8h}{system.\+h}}\item 
+src/\mbox{\hyperlink{system_8cpp}{system.\+cpp}}\end{DoxyCompactItemize}

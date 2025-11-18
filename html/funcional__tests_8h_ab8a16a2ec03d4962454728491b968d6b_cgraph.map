@@ -1,0 +1,18 @@
+<map id="exponentialFunctionalTest" name="exponentialFunctionalTest">
+<area shape="rect" id="Node000001" title="Executa o teste funcional de um modelo com crescimento exponencial." alt="" coords="5,80,197,105"/>
+<area shape="rect" id="Node000002" href="$classModel.html#a6668dfab0cefe8a4c62d6be360f6196b" title="Adiciona um fluxo ao modelo." alt="" coords="254,5,379,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,77,244,39,264,33,266,38,246,45,139,82"/>
+<area shape="rect" id="Node000003" href="$classModel.html#a6c36d55e961bf789cda25772e4246c45" title="Adiciona um sistema ao modelo." alt="" coords="245,55,388,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,79,231,75,232,80,198,84"/>
+<area shape="rect" id="Node000004" href="$classSystem.html#aa7d17369d1034e7d8643a63f69d1901d" title="Obtém o valor atual do sistema." alt="" coords="436,105,572,131"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="198,96,422,110,422,116,197,101"/>
+<area shape="rect" id="Node000005" href="$classModel.html#add1d986de06782723836ea6e07b9e6b6" title="Executa a simulação." alt="" coords="271,156,362,181"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="139,103,268,149,266,154,137,108"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="362,154,443,132,444,137,363,159"/>
+<area shape="rect" id="Node000006" href="$classFlow.html#a1f3858f90d141807377c2640fb5dd0fc" title="Obtém o sistema de origem." alt="" coords="441,155,567,180"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="362,166,427,165,427,171,362,171"/>
+<area shape="rect" id="Node000007" href="$classFlow.html#aff8a0f8ca8dc50d37c92ab7556e172b5" title="Obtém o sistema de destino." alt="" coords="443,204,565,229"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="363,178,441,198,440,203,362,183"/>
+<area shape="rect" id="Node000008" href="$classSystem.html#a5343de0a45485edd88bc87f338fe9a19" title="Define um novo valor para o sistema." alt="" coords="437,253,571,279"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="337,179,382,208,437,240,451,246,449,251,435,244,379,213,334,184"/>
+</map>

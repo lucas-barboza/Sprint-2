@@ -1,0 +1,9 @@
+<map id="testSystem" name="testSystem">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,101,80"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#a30116b105d876ff2b445c0c7d99816bb" title="Obtém o nome do sistema." alt="" coords="149,5,288,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,52,161,32,163,37,97,57"/>
+<area shape="rect" id="Node000003" href="$classSystem.html#aa7d17369d1034e7d8643a63f69d1901d" title="Obtém o valor atual do sistema." alt="" coords="151,55,287,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="102,65,137,65,137,70,102,70"/>
+<area shape="rect" id="Node000004" href="$classSystem.html#a5343de0a45485edd88bc87f338fe9a19" title="Define um novo valor para o sistema." alt="" coords="151,104,286,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="97,77,163,97,161,102,96,83"/>
+</map>

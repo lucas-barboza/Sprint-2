@@ -1,0 +1,7 @@
+source venv/bin/activate
+
+python servidor_myftp.py
+
+python cliente_terminal_myftp.py
+
+python cliente_gui_myftp.py

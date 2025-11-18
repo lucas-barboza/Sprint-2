@@ -1,0 +1,7 @@
+<map id="test/unit/main.cpp" name="test/unit/main.cpp">
+<area shape="rect" id="Node000001" title="Ponto de entrada para a execução dos testes unitários." alt="" coords="41,5,181,31"/>
+<area shape="rect" id="Node000002" href="$unit__tests_8h.html" title="Declaração das funções de teste unitário para as classes do simulador." alt="" coords="5,79,104,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,33,74,69,70,66,99,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="128,79,208,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="122,29,152,66,148,70,118,33"/>
+</map>

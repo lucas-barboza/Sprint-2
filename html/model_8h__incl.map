@@ -1,0 +1,13 @@
+<map id="src/model.h" name="src/model.h">
+<area shape="rect" id="Node000001" title="Cabeçalho da classe Model, o contêiner principal da simulação." alt="" coords="65,5,164,31"/>
+<area shape="rect" id="Node000002" href="$system_8h.html" title="Cabeçalho da classe System, a unidade fundamental do modelo." alt="" coords="5,152,88,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,32,76,80,55,139,50,138,71,77,103,29"/>
+<area shape="rect" id="Node000004" href="$flow_8h.html" title="Cabeçalho da classe abstrata Flow, que define o fluxo entre sistemas." alt="" coords="85,79,145,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="117,31,117,65,112,65,112,31"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="169,79,231,104"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="130,29,177,68,174,72,127,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="56,225,115,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="55,176,75,212,70,215,51,179"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="105,106,69,144,65,140,102,102"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="116,105,103,178,94,213,89,211,97,177,110,104"/>
+</map>

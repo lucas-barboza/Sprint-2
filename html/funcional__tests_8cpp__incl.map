@@ -1,0 +1,26 @@
+<map id="test/funcional/funcional_tests.cpp" name="test/funcional/funcional_tests.cpp">
+<area shape="rect" id="Node000001" title="Implementação dos testes funcionais e das classes de fluxo concretas." alt="" coords="177,5,352,45"/>
+<area shape="rect" id="Node000002" href="$funcional__tests_8h.html" title="Cabeçalho para os testes funcionais e definição das classes de fluxo concretas." alt="" coords="27,93,161,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,48,132,90,130,85,223,43"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="185,93,254,119"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="256,47,235,83,230,80,251,44"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="279,93,341,119"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="278,44,299,80,294,83,273,47"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="366,93,446,119"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="300,43,374,84,371,89,297,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="22,387,81,412"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="85,121,47,170,27,204,12,241,9,277,15,313,26,346,39,373,35,376,21,348,9,314,3,277,7,239,22,202,43,167,81,117"/>
+<area shape="rect" id="Node000004" href="$model_8h.html" title="Cabeçalho da classe Model, o contêiner principal da simulação." alt="" coords="82,167,205,192"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="104,117,130,154,125,157,100,121"/>
+<area shape="rect" id="Node000005" href="$system_8h.html" title="Cabeçalho da classe System, a unidade fundamental do modelo." alt="" coords="126,313,209,339"/>
+<area shape="poly" id="edge10_Node000002_Node000005" title=" " alt="" coords="147,116,187,134,204,148,219,165,227,183,229,202,223,240,206,275,187,304,183,301,202,272,217,238,224,202,221,184,214,168,201,152,184,139,145,121"/>
+<area shape="rect" id="Node000006" href="$flow_8h.html" title="Cabeçalho da classe abstrata Flow, que define o fluxo entre sistemas." alt="" coords="21,240,81,265"/>
+<area shape="poly" id="edge11_Node000002_Node000006" title=" " alt="" coords="91,120,72,167,58,227,53,226,67,166,86,118"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="156,191,171,212,183,239,185,271,179,301,174,300,180,271,178,241,166,215,151,194"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="130,194,79,234,75,229,127,190"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="105,240,168,265"/>
+<area shape="poly" id="edge9_Node000004_Node000007" title=" " alt="" coords="145,193,142,227,136,226,139,192"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="150,341,83,382,80,377,147,336"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="54,266,54,373,49,373,49,266"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="71,263,138,304,135,308,68,268"/>
+</map>

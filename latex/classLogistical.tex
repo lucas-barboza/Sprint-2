@@ -1,0 +1,121 @@
+\doxysection{Logistical Class Reference}
+\hypertarget{classLogistical}{}\label{classLogistical}\index{Logistical@{Logistical}}
+
+
+Implementação de um fluxo com crescimento logístico.  
+
+
+
+
+{\ttfamily \#include $<$funcional\+\_\+tests.\+h$>$}
+
+
+
+Inheritance diagram for Logistical\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=164pt]{classLogistical__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Logistical\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=164pt]{classLogistical__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808}{Logistical}} (std\+::string name, \mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}source, \mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}target)
+\item 
+double \mbox{\hyperlink{classLogistical_af7262017be238ab749989cd5728aaaa7}{execute}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classFlow}{Flow}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Flow} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classFlow_a4d8056faf8c4bb3c5f2f0baa1f1d7a62}{Flow}} (const std\+::string \&name, \mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}source=nullptr, \mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}target=nullptr)
+\begin{DoxyCompactList}\small\item\em Construtor com parâmetros. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classFlow_a5a65e36c874c5cd5283ac32a33eb0a8b}{Flow}} (const \mbox{\hyperlink{classFlow}{Flow}} \&other)
+\begin{DoxyCompactList}\small\item\em Construtor de cópia. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Flow} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classFlow}{Flow}} \& \mbox{\hyperlink{classFlow_a5f7550e37445bb6ae955beffd1fa857a}{operator=}} (const \mbox{\hyperlink{classFlow}{Flow}} \&other)
+\begin{DoxyCompactList}\small\item\em Operador de atribuição. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classFlow_aadd3a8ab712a2063461d917a867eedc4}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Obtém o nome do fluxo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classFlow_a1f3858f90d141807377c2640fb5dd0fc}{get\+Source}} () const
+\begin{DoxyCompactList}\small\item\em Obtém o sistema de origem. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classFlow_aff8a0f8ca8dc50d37c92ab7556e172b5}{get\+Target}} () const
+\begin{DoxyCompactList}\small\item\em Obtém o sistema de destino. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classFlow_a250fc53158862fc0db77b323a33e48a3}{set\+Source}} (\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}source)
+\begin{DoxyCompactList}\small\item\em Define o sistema de origem. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classFlow_ab69903880174e5bcdc0d815b5de7b3e0}{set\+Target}} (\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}target)
+\begin{DoxyCompactList}\small\item\em Define o sistema de destino. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementação de um fluxo com crescimento logístico. 
+
+A taxa de fluxo leva em conta a "{}capacidade de suporte"{} de um sistema, sendo influenciada pelo valor do sistema de destino. Fórmula\+: {\ttfamily valor = 0.\+01 \texorpdfstring{$\ast$}{*} sistema\+\_\+destino-\/\texorpdfstring{$>$}{>}get\+Value() \texorpdfstring{$\ast$}{*} (1 -\/ sistema\+\_\+destino-\/\texorpdfstring{$>$}{>}get\+Value() / 70.\+0)} 
+
+\label{doc-constructors}
+\Hypertarget{classLogistical_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808}\index{Logistical@{Logistical}!Logistical@{Logistical}}
+\index{Logistical@{Logistical}!Logistical@{Logistical}}
+\doxysubsubsection{\texorpdfstring{Logistical()}{Logistical()}}
+{\footnotesize\ttfamily \label{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808} 
+Logistical\+::\+Logistical (\begin{DoxyParamCaption}\item[{std\+::string}]{name}{, }\item[{\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}}]{source}{, }\item[{\mbox{\hyperlink{classSystem}{System}} \texorpdfstring{$\ast$}{*}}]{target}{}\end{DoxyParamCaption})}
+
+
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=300pt]{classLogistical_a0223a3aca27de6ee6bd4331d68b8e808_cgraph}
+\end{center}
+\end{figure}
+
+
+\label{doc-func-members}
+\Hypertarget{classLogistical_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classLogistical_af7262017be238ab749989cd5728aaaa7}\index{Logistical@{Logistical}!execute@{execute}}
+\index{execute@{execute}!Logistical@{Logistical}}
+\doxysubsubsection{\texorpdfstring{execute()}{execute()}}
+{\footnotesize\ttfamily \label{classLogistical_af7262017be238ab749989cd5728aaaa7} 
+double Logistical\+::execute (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classFlow_a619be0b590c78202127bc6ac7fb04029}{Flow}}.
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=325pt]{classLogistical_af7262017be238ab749989cd5728aaaa7_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+test/funcional/\mbox{\hyperlink{funcional__tests_8h}{funcional\+\_\+tests.\+h}}\item 
+test/funcional/\mbox{\hyperlink{funcional__tests_8cpp}{funcional\+\_\+tests.\+cpp}}\end{DoxyCompactItemize}
